@@ -1,50 +1,50 @@
 {
   "schema_version": 1,
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T16:22:52.670285+00:00",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T20:46:45.267989+00:00",
   "timezone": "Europe/Lisbon",
   "mode": "demonstracao",
   "social_publishing_enabled": false,
-  "release_tag": "rascunhos-2026-12-06-r47672541900-a1",
-  "source_url": "https://github.com/amuadosf-cyber/petnova-portugal/releases/tag/rascunhos-2026-12-06-r47672541900-a1",
-  "bundle_url": "https://github.com/amuadosf-cyber/petnova-portugal/releases/download/rascunhos-2026-12-06-r47672541900-a1/petnova-2026-12-06.zip",
+  "release_tag": "rascunhos-2026-12-07-r47915021416-a1",
+  "source_url": "https://github.com/amuadosf-cyber/petnova-portugal/releases/tag/rascunhos-2026-12-07-r47915021416-a1",
+  "bundle_url": "https://github.com/amuadosf-cyber/petnova-portugal/releases/download/rascunhos-2026-12-07-r47915021416-a1/petnova-2026-12-07.zip",
   "posts": [
     {
-      "id": "2026-12-06-1230-p3",
-      "product_name": "Tapete para comedouros",
-      "hook": "Organize suas refeições com um tapete aconchegante",
-      "scheduled_at": "2026-12-06T12:30:00+00:00",
+      "id": "2026-12-07-1230-p5",
+      "product_name": "Removedor de pelos reutilizável",
+      "hook": "Casa com animais, casa com vida",
+      "scheduled_at": "2026-12-07T12:30:00+00:00",
       "status": "rascunho",
-      "ai_used": true,
+      "ai_used": false,
       "captions": {
-        "tiktok": "Organize suas refeições com um tapete aconchegante\n\nTapete para comedouros — um conceito do nosso catálogo.\nLoja em demonstração. Não aceitamos encomendas nem pagamentos.\n\nConhece o projeto: https://amuadosf-cyber.github.io/petnova-portugal/?utm_source=tiktok&utm_medium=organic_social&utm_campaign=2026-12-06-1230-p3\n#PetNovaPortugal #CaesEGatos #AnimaisDeEstimacao",
-        "instagram": "Organize suas refeições com um tapete aconchegante\n\nTapete para comedouros — um conceito do nosso catálogo.\nLoja em demonstração. Não aceitamos encomendas nem pagamentos.\n\nConhece o projeto: https://amuadosf-cyber.github.io/petnova-portugal/?utm_source=instagram&utm_medium=organic_social&utm_campaign=2026-12-06-1230-p3\n#PetNovaPortugal #CaesEGatos #AnimaisDeEstimacao",
-        "youtube": "Organize suas refeições com um tapete aconchegante\n\nTapete para comedouros — um conceito do nosso catálogo.\nLoja em demonstração. Não aceitamos encomendas nem pagamentos.\n\nConhece o projeto: https://amuadosf-cyber.github.io/petnova-portugal/?utm_source=youtube&utm_medium=organic_social&utm_campaign=2026-12-06-1230-p3\n#PetNovaPortugal #CaesEGatos #AnimaisDeEstimacao"
+        "tiktok": "Casa com animais, casa com vida\n\nRemovedor de pelos reutilizável — um conceito do nosso catálogo.\nLoja em demonstração. Não aceitamos encomendas nem pagamentos.\n\nConhece o projeto: https://amuadosf-cyber.github.io/petnova-portugal/?utm_source=tiktok&utm_medium=organic_social&utm_campaign=2026-12-07-1230-p5\n#PetNovaPortugal #CaesEGatos #AnimaisDeEstimacao",
+        "instagram": "Casa com animais, casa com vida\n\nRemovedor de pelos reutilizável — um conceito do nosso catálogo.\nLoja em demonstração. Não aceitamos encomendas nem pagamentos.\n\nConhece o projeto: https://amuadosf-cyber.github.io/petnova-portugal/?utm_source=instagram&utm_medium=organic_social&utm_campaign=2026-12-07-1230-p5\n#PetNovaPortugal #CaesEGatos #AnimaisDeEstimacao",
+        "youtube": "Casa com animais, casa com vida\n\nRemovedor de pelos reutilizável — um conceito do nosso catálogo.\nLoja em demonstração. Não aceitamos encomendas nem pagamentos.\n\nConhece o projeto: https://amuadosf-cyber.github.io/petnova-portugal/?utm_source=youtube&utm_medium=organic_social&utm_campaign=2026-12-07-1230-p5\n#PetNovaPortugal #CaesEGatos #AnimaisDeEstimacao"
       },
       "media": {
-        "video": "https://github.com/amuadosf-cyber/petnova-portugal/releases/download/rascunhos-2026-12-06-r47672541900-a1/2026-12-06-1230-p3.mp4",
-        "ad": "https://github.com/amuadosf-cyber/petnova-portugal/releases/download/rascunhos-2026-12-06-r47672541900-a1/2026-12-06-1230-p3.png",
-        "subtitles": "https://github.com/amuadosf-cyber/petnova-portugal/releases/download/rascunhos-2026-12-06-r47672541900-a1/2026-12-06-1230-p3.srt",
-        "vtt": "https://github.com/amuadosf-cyber/petnova-portugal/releases/download/rascunhos-2026-12-06-r47672541900-a1/2026-12-06-1230-p3.vtt"
+        "video": "https://github.com/amuadosf-cyber/petnova-portugal/releases/download/rascunhos-2026-12-07-r47915021416-a1/2026-12-07-1230-p5.mp4",
+        "ad": "https://github.com/amuadosf-cyber/petnova-portugal/releases/download/rascunhos-2026-12-07-r47915021416-a1/2026-12-07-1230-p5.png",
+        "subtitles": "https://github.com/amuadosf-cyber/petnova-portugal/releases/download/rascunhos-2026-12-07-r47915021416-a1/2026-12-07-1230-p5.srt",
+        "vtt": "https://github.com/amuadosf-cyber/petnova-portugal/releases/download/rascunhos-2026-12-07-r47915021416-a1/2026-12-07-1230-p5.vtt"
       }
     },
     {
-      "id": "2026-12-06-1930-p4",
-      "product_name": "Bebedouro portátil para cães",
-      "hook": "Bebedouro portátil para cães",
-      "scheduled_at": "2026-12-06T19:30:00+00:00",
+      "id": "2026-12-07-1930-p1",
+      "product_name": "Escova para remover pelos",
+      "hook": "Um momento de cuidado e companhia",
+      "scheduled_at": "2026-12-07T19:30:00+00:00",
       "status": "rascunho",
       "ai_used": true,
       "captions": {
-        "tiktok": "Bebedouro portátil para cães\n\nBebedouro portátil para cães — um conceito do nosso catálogo.\nLoja em demonstração. Não aceitamos encomendas nem pagamentos.\n\nConhece o projeto: https://amuadosf-cyber.github.io/petnova-portugal/?utm_source=tiktok&utm_medium=organic_social&utm_campaign=2026-12-06-1930-p4\n#PetNovaPortugal #CaesEGatos #AnimaisDeEstimacao",
-        "instagram": "Bebedouro portátil para cães\n\nBebedouro portátil para cães — um conceito do nosso catálogo.\nLoja em demonstração. Não aceitamos encomendas nem pagamentos.\n\nConhece o projeto: https://amuadosf-cyber.github.io/petnova-portugal/?utm_source=instagram&utm_medium=organic_social&utm_campaign=2026-12-06-1930-p4\n#PetNovaPortugal #CaesEGatos #AnimaisDeEstimacao",
-        "youtube": "Bebedouro portátil para cães\n\nBebedouro portátil para cães — um conceito do nosso catálogo.\nLoja em demonstração. Não aceitamos encomendas nem pagamentos.\n\nConhece o projeto: https://amuadosf-cyber.github.io/petnova-portugal/?utm_source=youtube&utm_medium=organic_social&utm_campaign=2026-12-06-1930-p4\n#PetNovaPortugal #CaesEGatos #AnimaisDeEstimacao"
+        "tiktok": "Um momento de cuidado e companhia\n\nEscova para remover pelos — um conceito do nosso catálogo.\nLoja em demonstração. Não aceitamos encomendas nem pagamentos.\n\nConhece o projeto: https://amuadosf-cyber.github.io/petnova-portugal/?utm_source=tiktok&utm_medium=organic_social&utm_campaign=2026-12-07-1930-p1\n#PetNovaPortugal #CaesEGatos #AnimaisDeEstimacao",
+        "instagram": "Um momento de cuidado e companhia\n\nEscova para remover pelos — um conceito do nosso catálogo.\nLoja em demonstração. Não aceitamos encomendas nem pagamentos.\n\nConhece o projeto: https://amuadosf-cyber.github.io/petnova-portugal/?utm_source=instagram&utm_medium=organic_social&utm_campaign=2026-12-07-1930-p1\n#PetNovaPortugal #CaesEGatos #AnimaisDeEstimacao",
+        "youtube": "Um momento de cuidado e companhia\n\nEscova para remover pelos — um conceito do nosso catálogo.\nLoja em demonstração. Não aceitamos encomendas nem pagamentos.\n\nConhece o projeto: https://amuadosf-cyber.github.io/petnova-portugal/?utm_source=youtube&utm_medium=organic_social&utm_campaign=2026-12-07-1930-p1\n#PetNovaPortugal #CaesEGatos #AnimaisDeEstimacao"
       },
       "media": {
-        "video": "https://github.com/amuadosf-cyber/petnova-portugal/releases/download/rascunhos-2026-12-06-r47672541900-a1/2026-12-06-1930-p4.mp4",
-        "ad": "https://github.com/amuadosf-cyber/petnova-portugal/releases/download/rascunhos-2026-12-06-r47672541900-a1/2026-12-06-1930-p4.png",
-        "subtitles": "https://github.com/amuadosf-cyber/petnova-portugal/releases/download/rascunhos-2026-12-06-r47672541900-a1/2026-12-06-1930-p4.srt",
-        "vtt": "https://github.com/amuadosf-cyber/petnova-portugal/releases/download/rascunhos-2026-12-06-r47672541900-a1/2026-12-06-1930-p4.vtt"
+        "video": "https://github.com/amuadosf-cyber/petnova-portugal/releases/download/rascunhos-2026-12-07-r47915021416-a1/2026-12-07-1930-p1.mp4",
+        "ad": "https://github.com/amuadosf-cyber/petnova-portugal/releases/download/rascunhos-2026-12-07-r47915021416-a1/2026-12-07-1930-p1.png",
+        "subtitles": "https://github.com/amuadosf-cyber/petnova-portugal/releases/download/rascunhos-2026-12-07-r47915021416-a1/2026-12-07-1930-p1.srt",
+        "vtt": "https://github.com/amuadosf-cyber/petnova-portugal/releases/download/rascunhos-2026-12-07-r47915021416-a1/2026-12-07-1930-p1.vtt"
       }
     }
   ]
